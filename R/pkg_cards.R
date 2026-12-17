@@ -69,7 +69,7 @@ github_packages <- function(repos) {
       description = field("Description"),
       version     = field("Version"),
       pkgdown     = if (length(site)) site[1] else NA_character_,
-      repo        = paste0("https://github.com/", owner_repo),
+      repo        = vapply(pkgs, get, "", field = "_upstream"),
       universe    = NA_character_,
       stringsAsFactors = FALSE
     )
