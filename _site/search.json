@@ -63,20 +63,6 @@
     "text": "Printable PDFs. Each package’s documentation site also links to its own cheatsheet.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nFRAMverse\n\n\nAll other FRAMverse packages.\n\n\n\nOct 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nframrsquared\n\n\nConnecting to FRAM databases, pulling and filtering tables, and analyzing runs.\n\n\n\nOct 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "developer_guide.html",
-    "href": "developer_guide.html",
-    "title": "Adding packages",
-    "section": "",
-    "text": "Adding packages\npackages.qmd auto-populates packages from the r-universe and github repsitories, using the functions in R/pkg-cards. If a new package is added to the R universe, by default it will be added to the “Additional FRAMverse” section. To shift it to key_packages or “Auxilary packages”, update the key_packages or auxillary_packages vectors defined in the first code chunk.\nFor packages on github but not in the R universe (presumably in the “Auxilary packages” or “See Also” section), it will be necessary to add them to the github_packages call in that section.\n\n\nAdding cheatsheets\nfetch_cheatsheets.R fetches cheatsheets from the cheatsheet repo, saves a local copy to /cheatsheets/, and renders a thumbnail image.\nHow it works now\n\ncheatsheet-sources.yml (in the site repo) is the only list you maintain. For each sheet it gives an id, the folder and PDF name in the cheatsheets repo, a description and a category. The two current sheets are already filled in; add more as we add more cheatsheets.\nBefore each build, R/fetch_cheatsheets.R does the following:\n\nDownloads each PDF to cheatsheets/.pdf.\nMakes a thumbnail of page 1, but only when the PDF has changed since the last build.\nReads the YAML header of each cheatsheet.md, taking the title from hero: title: and the card’s date from updated: “Updated 10/7/2026”.\nWrites cheatsheets.yml, which the listing page then displays."
-  },
-  {
     "objectID": "installation.html",
     "href": "installation.html",
     "title": "Installation",

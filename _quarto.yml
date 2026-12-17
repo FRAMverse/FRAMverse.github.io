@@ -1,10 +1,11 @@
 project:
+  type: website
   pre-render: Rscript R/fetch_cheatsheets.R
   resources:
     - cheatsheets/*.pdf
-  type: website
 
 website:
+  site-url: https://framverse.github.io
   title: "FRAMverse"
   navbar:
     left:
@@ -23,5 +24,4 @@ format:
     css: styles.css
     toc: true
 
-editor: visual
 
