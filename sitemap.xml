@@ -1,19 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://framverse.github.io/index.html</loc>
-    <lastmod>2026-12-17T23:26:21.781Z</lastmod>
+    <loc>https://framverse.github.io/packages.html</loc>
+    <lastmod>2026-12-17T23:42:42.110Z</lastmod>
+  </url>
+  <url>
+    <loc>https://framverse.github.io/posts/2026-12-17-framverse-launch/index.html</loc>
+    <lastmod>2026-12-17T23:42:42.110Z</lastmod>
   </url>
   <url>
     <loc>https://framverse.github.io/installation.html</loc>
-    <lastmod>2026-12-17T23:26:21.781Z</lastmod>
+    <lastmod>2026-12-17T23:42:42.110Z</lastmod>
   </url>
   <url>
     <loc>https://framverse.github.io/cheatsheets.html</loc>
-    <lastmod>2026-12-17T23:26:21.781Z</lastmod>
+    <lastmod>2026-12-17T23:42:42.110Z</lastmod>
   </url>
   <url>
-    <loc>https://framverse.github.io/packages.html</loc>
-    <lastmod>2026-12-17T23:26:21.781Z</lastmod>
+    <loc>https://framverse.github.io/news.html</loc>
+    <lastmod>2026-12-17T23:42:42.110Z</lastmod>
+  </url>
+  <url>
+    <loc>https://framverse.github.io/index.html</loc>
+    <lastmod>2026-12-17T23:42:42.110Z</lastmod>
   </url>
 </urlset>
