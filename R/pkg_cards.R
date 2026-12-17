@@ -17,12 +17,13 @@ universe_packages <- function(universe = "framverse",
     description = vapply(pkgs, get, "", field = "Description"),
     version     = vapply(pkgs, get, "", field = "Version"),
     pkgdown     = vapply(pkgs, get, "", field = "_pkgdown"),
-    repo        = vapply(pkgs, get, "", field = "_devurl"),
+    repo        = vapply(pkgs, get, "", field = "_upstream"),
     universe    = universe,
     stringsAsFactors = FALSE
   )
 }
 
+## sandbox debugging!
 
 # Same columns as universe_packages(), but read from GitHub repos directly.
 # `repos` is a vector like c("owner/repo", "owner/repo/subdir", "owner/repo@branch").
@@ -69,7 +70,7 @@ github_packages <- function(repos) {
       description = field("Description"),
       version     = field("Version"),
       pkgdown     = if (length(site)) site[1] else NA_character_,
-      repo        = vapply(pkgs, get, "", field = "_upstream"),
+      repo        = paste0("https://github.com/", owner_repo),
       universe    = NA_character_,
       stringsAsFactors = FALSE
     )
