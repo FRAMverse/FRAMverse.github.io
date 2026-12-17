@@ -1,21 +1,16 @@
-.Rproj.user
-.Rhistory
-.RData
-.httr-oauth
-.DS_Store
-.quarto
-
-# Quarto build output (published to the gh-pages branch, not main)
-_site/
-.quarto/
-**/*.quarto_ipynb
-
-# Generated at render time by R/fetch_cheatsheets.R
-cheatsheets/
-cheatsheets.yml
-
 # R / RStudio
 .Rproj.user
 .Rhistory
 .RData
 .Ruserdata
+.httr-oauth
+.DS_Store
+
+# Quarto build output (published to the gh-pages branch, not main)
+/_site/
+/.quarto/
+**/*.quarto_ipynb
+
+# Generated at render time by R/fetch_cheatsheets.R
+/cheatsheets/
+/cheatsheets.yml
