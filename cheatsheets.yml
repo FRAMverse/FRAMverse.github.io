@@ -1,0 +1,17 @@
+- title: framrsquared
+  description: Connecting to FRAM databases, pulling and filtering tables, and analyzing
+    runs.
+  path: cheatsheets/framrsquared.pdf
+  image: cheatsheets/thumbs/framrsquared.png
+  categories:
+  - framrsquared
+  date: '2026-10-07'
+  source: https://github.com/FRAMverse/cheatsheets/tree/main/framrsquared
+- title: FRAMverse
+  description: All other FRAMverse packages.
+  path: cheatsheets/framverse.pdf
+  image: cheatsheets/thumbs/framverse.png
+  categories:
+  - framverse
+  date: '2026-10-08'
+  source: https://github.com/FRAMverse/cheatsheets/tree/main/remaining%20framverse

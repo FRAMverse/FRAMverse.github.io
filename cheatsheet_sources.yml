@@ -1,0 +1,21 @@
+# Which cheatsheets the site shows, and where they live in the cheatsheets repo.
+# R/fetch_cheatsheets.R reads this before each render, copies each PDF into
+# cheatsheets/<id>.pdf, makes a thumbnail, and writes cheatsheets.yml for the
+# listing page. Title and date come from each cheatsheet.md's YAML header
+# (hero: title, and updated:), so they stay in sync with the sheet itself.
+
+repo: FRAMverse/cheatsheets
+branch: main
+
+sheets:
+  - id: framrsquared              # -> site URL: /cheatsheets/framrsquared.pdf
+    dir: framrsquared             # folder in the cheatsheets repo
+    pdf: framrsquared_cheatsheet.pdf
+    description: "Connecting to FRAM databases, pulling and filtering tables, and analyzing runs."
+    categories: [framrsquared]
+
+  - id: framverse
+    dir: remaining framverse
+    pdf: framverse_cheatsheet.pdf
+    description: "All other FRAMverse packages."
+    categories: [framverse]

@@ -1,0 +1,18 @@
+---
+title: "Cheatsheets"
+description: "Short references for each package. Click a cheatsheet to open the PDF."
+listing:
+  contents: cheatsheets.yml
+  type: grid
+  grid-columns: 2
+  fields: [image, title, subtitle, description, date]
+  date-format: "MMM YYYY"
+  sort: "title"
+  categories: true
+  image-height: 260px
+  sort-ui: false
+  filter-ui: true
+page-layout: full
+---
+
+Printable PDFs. Each package's documentation site also links to its own cheatsheet.

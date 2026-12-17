@@ -1,0 +1,31 @@
+---
+title: "Installation"
+---
+
+# Installation and Use
+
+Install the whole suite of FRAMverse R packages with the metapackage:
+  
+```r
+install.packages("framverse",
+                 repos = c("https://framverse.r-universe.dev",
+                           "https://cloud.r-project.org"))
+```
+
+The suite of packages can then be loaded in scripts with `library(framverse)` or individually by package name
+(e.g., `library(framrsquared)`).
+
+# Making framverse access persistent
+
+To make it easier to install and update the `framverse` packages, you can add the framverse
+r-universe to the list of locations R uses to find packages.
+
+Add the following code to your Rprofile (e.g., with `usethis::edit_r_profile`):
+
+```r
+options(repos = c(
+  you  = "https://you.r-universe.dev",
+  CRAN = "https://cloud.r-project.org"))
+```
+
+After doing so, `install.packages` and updating will work as if the framverse packages are on CRAN.

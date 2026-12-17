@@ -1,0 +1,27 @@
+project:
+  pre-render: Rscript R/fetch_cheatsheets.R
+  resources:
+    - cheatsheets/*.pdf
+  type: website
+
+website:
+  title: "FRAMverse"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: packages.qmd
+        text: Packages
+      - href: cheatsheets.qmd
+        text: Cheatsheets
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+
