@@ -1,5 +1,19 @@
 [
   {
+    "objectID": "installation.html",
+    "href": "installation.html",
+    "title": "Installation",
+    "section": "",
+    "text": "Installation and Use\nInstall the whole suite of FRAMverse R packages with the metapackage:\ninstall.packages(\"framverse\",\n                 repos = c(\"https://framverse.r-universe.dev\",\n                           \"https://cloud.r-project.org\"))\nThe suite of packages can then be loaded in scripts with library(framverse) or individually by package name (e.g., library(framrsquared)).\n\n\nMaking framverse access persistent\nTo make it easier to install and update the framverse packages, you can add the framverse r-universe to the list of locations R uses to find packages.\nAdd the following code to your Rprofile (e.g., with usethis::edit_r_profile):\noptions(repos = c(\n  you  = \"https://you.r-universe.dev\",\n  CRAN = \"https://cloud.r-project.org\"))\nAfter doing so, install.packages and updating will work as if the framverse packages are on CRAN."
+  },
+  {
+    "objectID": "cheatsheets.html",
+    "href": "cheatsheets.html",
+    "title": "Cheatsheets",
+    "section": "",
+    "text": "Printable PDFs. Each package’s documentation site also links to its own cheatsheet.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nFRAMverse\n\n\nAll other FRAMverse packages.\n\n\n\nOct 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nframrsquared\n\n\nConnecting to FRAM databases, pulling and filtering tables, and analyzing runs.\n\n\n\nOct 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "packages.html",
     "href": "packages.html",
     "title": "FRAMverse software",
@@ -54,19 +68,5 @@
     "title": "FRAMverse",
     "section": "",
     "text": "R packages for salmon management\nThe framverse meta-package is a collection of R packages to support salmon management in Washington State, with a particular emphasis on working with the Fishery Regulation Assessment Model (FRAM). These packages are maintained by the FRAM team of the Washington Department of Fish and Wildlife (WDFW).\nInstall the framverse package suite with\ninstall.packages(\"framverse\",\n                 repos = c(\"https://framverse.r-universe.dev\",\n                           \"https://cloud.r-project.org\"))\nThe following packages are included in framverse: .\nFor details on these packages and other software the WDFW FRAM team maintains, see Packages."
-  },
-  {
-    "objectID": "cheatsheets.html",
-    "href": "cheatsheets.html",
-    "title": "Cheatsheets",
-    "section": "",
-    "text": "Printable PDFs. Each package’s documentation site also links to its own cheatsheet.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nFRAMverse\n\n\nAll other FRAMverse packages.\n\n\n\nOct 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nframrsquared\n\n\nConnecting to FRAM databases, pulling and filtering tables, and analyzing runs.\n\n\n\nOct 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "installation.html",
-    "href": "installation.html",
-    "title": "Installation",
-    "section": "",
-    "text": "Installation and Use\nInstall the whole suite of FRAMverse R packages with the metapackage:\ninstall.packages(\"framverse\",\n                 repos = c(\"https://framverse.r-universe.dev\",\n                           \"https://cloud.r-project.org\"))\nThe suite of packages can then be loaded in scripts with library(framverse) or individually by package name (e.g., library(framrsquared)).\n\n\nMaking framverse access persistent\nTo make it easier to install and update the framverse packages, you can add the framverse r-universe to the list of locations R uses to find packages.\nAdd the following code to your Rprofile (e.g., with usethis::edit_r_profile):\noptions(repos = c(\n  you  = \"https://you.r-universe.dev\",\n  CRAN = \"https://cloud.r-project.org\"))\nAfter doing so, install.packages and updating will work as if the framverse packages are on CRAN."
   }
 ]
