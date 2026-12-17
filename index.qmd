@@ -1,14 +1,21 @@
 ---
 title: "FRAMverse"
+listing:
+  id: latest-news
+  contents: posts
+  sort: "date desc"
+  max-items: 3
+  type: grid
+  fields: [title, date, description]
 ---
 
 # R packages for salmon management
 
 The framverse meta-package is a collection of R packages to support salmon management in Washington State, with a particular emphasis on working with the [Fishery Regulation Assessment Model](https://framverse.github.io/fram_doc/) (FRAM). These packages are maintained by the FRAM team of the Washington Department of Fish and Wildlife (WDFW).
 
-Install the framverse package suite with 
+Install the framverse package suite with
 
-```r
+``` r
 install.packages("framverse",
                  repos = c("https://framverse.r-universe.dev",
                            "https://cloud.r-project.org"))
@@ -18,3 +25,8 @@ The following packages are included in `framverse`: .
 
 For details on these packages and other software the WDFW FRAM team maintains, see [Packages](packages.qmd).
 
+# Latest news
+
+::: {#latest-news}
+
+:::

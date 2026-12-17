@@ -1,0 +1,4 @@
+# applies to every post in this folder
+freeze: true
+title-block-banner: true
+author: "FRAMverse team"
