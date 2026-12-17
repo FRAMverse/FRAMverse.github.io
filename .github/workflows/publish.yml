@@ -40,6 +40,7 @@ jobs:
             any::yaml
             any::pdftools
             any::png
+            any::tidyverse
 
       - name: Render and publish
         uses: quarto-dev/quarto-actions/publish@v2
