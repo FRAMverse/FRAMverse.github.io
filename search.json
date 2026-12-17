@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "packages.html",
+    "href": "packages.html",
+    "title": "FRAMverse software",
+    "section": "",
+    "text": "The following packages are included in the framverse metapackage, and can be installed and loaded together (see Installation).\n\n\n\n\n\n\n\n\n\n\nv0.8.1.9000\n\n\nFRAM Database Interface\nA convenient tool for interfacing with FRAM access databases in R environments.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv1.1.0\n\n\nStreamline working with Terminal Area Management Modules\nA convenient tool for interfacing with Terminal Area Manamagement Modules (TAMMs) in R environments.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nv0.0.1\n\n\nStreamlines Excel File Automation\nUseful tools for automation of excel file data entry, especially transferring parts of one sheet into a sheet of another file.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.0.0.9000\n\n\nWhat the Package Does (One Line, Title Case)\nQAQC tools for comparing FRAM databases.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.2.0\n\n\nFRAM LUTs and mappings\nLook-up tables and convenience functions for working with FRAM tables.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.2.0\n\n\nCompare excel sheets\n`xldiff` provides tools to compare excel sheets, broadly inspired by \"diff\"-type functions. Provided functions can read sheets of two excel files and produce a third file that highlights cells that have changed. In the …\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\n\n\nThe framrsquared package is in active development, but it also underpins many of our team’s workflows. As such, active development is done on a separate “dev” branch, and integrated into the main version of framrsquared periodically. To access the latest features and updates, install framrsquared.dev and then use library(framrsquared.dev) instead of library(framrsquared) in scripts.\n\n\n\n\n\n\n\n\nv0.8.1.9001\n\n\n[Development version of] FRAM Database Interface\n[Development version of] a convenient tool for interfacing with FRAM access databases in R environments.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\n\nThese packages are not included in the framverse package, but are maintained by our team and may be useful to salmon modelers. They can be installed individaually through R-universe or GitHub (follow individual package links for instructions).\n\n\n\n\n\n\n\n\nv0.0.0.9000\n\n\nSummarize Package Repositories And Their Relationships\nHelps understand github-based R packages and their relationships. Includes tools to summarize package status, issues, pull requests, as well as download complete backups of Github Issues and Pull Requests.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\nv0.2.0\n\n\nPackage to interface with the WDFW Puget Sound sampling database\nThe pssp package serves as an interface between R and the Puget Sound sampling database. It\"s goal is to ease the burden of retrieving and analyzing sport creel information in Puget Sound.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.1.0\n\n\nPlotting tools for evaluating Coho run reconstructions\nOne of the yearly tasks of the FRAM team is to complete the Coho Run Reconstruction. This involves careful evaluation of myriad values in excel files to confirm that they are within reasonable expectations. This package…\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.2.1\n\n\nVisualize Fitted MGCV Models With Seasonal Smooths\nWhat the package does (one paragraph).\n\nDocs\nGitHub\n\n\n\n\n\n\n\n\nThese packages are not managed by our team, but they are developed for the same WA salmon management process and may be useful to salmon modelers. Because we do not maintain them, we cannot guarantee their efficacy, but we have found several to be invaluable.\n\n\n\n\n\n\n\n\nv0.0.0.9000\n\n\nCreate \"Crayola\" Summary of TAMM File\nFor a Chinook TAMM file from the FRAM modeling process, produces a file summarizing the impacts for each key stock, as well as identifying the fisheries that most impact that stock.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.1.0\n\n\nTools for reviewing freshwater creel data\nR package for performing rigorous, standardized data quality assurance and quality control checks (QAQC) on freshwater recreational creel data.\n\nDocs\nGitHub\n\n\n\n\n\n\nv0.1.0\n\n\nForecast salmon returns\nProvides a set of data analysis and forecasting tools for analyzing environmental and ecological data. The package includes functions for data manipulation, time series forecasting, and statistical analysis, making it a…\n\nDocs\nGitHub\n\n\n\n\n\n\n\nv0.0.0.9000\n\n\nSibling Regression Salmon Forecasting\nThis package generates salmon return forecasts based on (ensembles of) sibling regression dynamic linear models.\n\nDocs\nGitHub"
+  },
+  {
+    "objectID": "packages.html#framverse-packages",
+    "href": "packages.html#framverse-packages",
+    "title": "FRAMverse software",
+    "section": "",
+    "text": "The following packages are included in the framverse metapackage, and can be installed and loaded together (see Installation).\n\n\n\n\n\n\n\n\n\n\nv0.8.1.9000\n\n\nFRAM Database Interface\nA convenient tool for interfacing with FRAM access databases in R environments.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv1.1.0\n\n\nStreamline working with Terminal Area Management Modules\nA convenient tool for interfacing with Terminal Area Manamagement Modules (TAMMs) in R environments.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nv0.0.1\n\n\nStreamlines Excel File Automation\nUseful tools for automation of excel file data entry, especially transferring parts of one sheet into a sheet of another file.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.0.0.9000\n\n\nWhat the Package Does (One Line, Title Case)\nQAQC tools for comparing FRAM databases.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.2.0\n\n\nFRAM LUTs and mappings\nLook-up tables and convenience functions for working with FRAM tables.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.2.0\n\n\nCompare excel sheets\n`xldiff` provides tools to compare excel sheets, broadly inspired by \"diff\"-type functions. Provided functions can read sheets of two excel files and produce a third file that highlights cells that have changed. In the …\n\nDocs\nGitHub\nR-universe"
+  },
+  {
+    "objectID": "packages.html#development-version-of-framrsquared",
+    "href": "packages.html#development-version-of-framrsquared",
+    "title": "FRAMverse software",
+    "section": "",
+    "text": "The framrsquared package is in active development, but it also underpins many of our team’s workflows. As such, active development is done on a separate “dev” branch, and integrated into the main version of framrsquared periodically. To access the latest features and updates, install framrsquared.dev and then use library(framrsquared.dev) instead of library(framrsquared) in scripts.\n\n\n\n\n\n\n\n\nv0.8.1.9001\n\n\n[Development version of] FRAM Database Interface\n[Development version of] a convenient tool for interfacing with FRAM access databases in R environments.\n\nDocs\nGitHub\nR-universe"
+  },
+  {
+    "objectID": "packages.html#auxilary-packages",
+    "href": "packages.html#auxilary-packages",
+    "title": "FRAMverse software",
+    "section": "",
+    "text": "These packages are not included in the framverse package, but are maintained by our team and may be useful to salmon modelers. They can be installed individaually through R-universe or GitHub (follow individual package links for instructions).\n\n\n\n\n\n\n\n\nv0.0.0.9000\n\n\nSummarize Package Repositories And Their Relationships\nHelps understand github-based R packages and their relationships. Includes tools to summarize package status, issues, pull requests, as well as download complete backups of Github Issues and Pull Requests.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\nv0.2.0\n\n\nPackage to interface with the WDFW Puget Sound sampling database\nThe pssp package serves as an interface between R and the Puget Sound sampling database. It\"s goal is to ease the burden of retrieving and analyzing sport creel information in Puget Sound.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.1.0\n\n\nPlotting tools for evaluating Coho run reconstructions\nOne of the yearly tasks of the FRAM team is to complete the Coho Run Reconstruction. This involves careful evaluation of myriad values in excel files to confirm that they are within reasonable expectations. This package…\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.2.1\n\n\nVisualize Fitted MGCV Models With Seasonal Smooths\nWhat the package does (one paragraph).\n\nDocs\nGitHub"
+  },
+  {
+    "objectID": "packages.html#see-also",
+    "href": "packages.html#see-also",
+    "title": "FRAMverse software",
+    "section": "",
+    "text": "These packages are not managed by our team, but they are developed for the same WA salmon management process and may be useful to salmon modelers. Because we do not maintain them, we cannot guarantee their efficacy, but we have found several to be invaluable.\n\n\n\n\n\n\n\n\nv0.0.0.9000\n\n\nCreate \"Crayola\" Summary of TAMM File\nFor a Chinook TAMM file from the FRAM modeling process, produces a file summarizing the impacts for each key stock, as well as identifying the fisheries that most impact that stock.\n\nDocs\nGitHub\nR-universe\n\n\n\n\n\n\n\nv0.1.0\n\n\nTools for reviewing freshwater creel data\nR package for performing rigorous, standardized data quality assurance and quality control checks (QAQC) on freshwater recreational creel data.\n\nDocs\nGitHub\n\n\n\n\n\n\nv0.1.0\n\n\nForecast salmon returns\nProvides a set of data analysis and forecasting tools for analyzing environmental and ecological data. The package includes functions for data manipulation, time series forecasting, and statistical analysis, making it a…\n\nDocs\nGitHub\n\n\n\n\n\n\n\nv0.0.0.9000\n\n\nSibling Regression Salmon Forecasting\nThis package generates salmon return forecasts based on (ensembles of) sibling regression dynamic linear models.\n\nDocs\nGitHub"
+  },
+  {
+    "objectID": "packages.html#fram-itself",
+    "href": "packages.html#fram-itself",
+    "title": "FRAMverse software",
+    "section": "FRAM itself",
+    "text": "FRAM itself\nWe maintain the The Fisheries Regulation Assessment Model (FRAM), which is written in Visual Basic .NET and compiled to executable. The latest official build of FRAM can be found on the NWIFC website, and can also be found in the bin/Debug folder on Github. Documentation for FRAM can be found here."
+  },
+  {
+    "objectID": "packages.html#build-local-rmis-database",
+    "href": "packages.html#build-local-rmis-database",
+    "title": "FRAMverse software",
+    "section": "Build local RMIS database",
+    "text": "Build local RMIS database\nThe Regional Mark Information System (RMIS) is home to Coded Wire Tag (CWT) data from across the pacific northwest. Unfortunately, navigating the user interface can be a little clunky. We maintain R code to generate and update a local sqlite database with the relevant CWT information for salmon modeling. We find this makes it much easier to understand and process CWT data."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "FRAMverse",
+    "section": "",
+    "text": "R packages for salmon management\nThe framverse meta-package is a collection of R packages to support salmon management in Washington State, with a particular emphasis on working with the Fishery Regulation Assessment Model (FRAM). These packages are maintained by the FRAM team of the Washington Department of Fish and Wildlife (WDFW).\nInstall the framverse package suite with\ninstall.packages(\"framverse\",\n                 repos = c(\"https://framverse.r-universe.dev\",\n                           \"https://cloud.r-project.org\"))\nThe following packages are included in framverse: .\nFor details on these packages and other software the WDFW FRAM team maintains, see Packages."
+  },
+  {
+    "objectID": "cheatsheets.html",
+    "href": "cheatsheets.html",
+    "title": "Cheatsheets",
+    "section": "",
+    "text": "Printable PDFs. Each package’s documentation site also links to its own cheatsheet.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nFRAMverse\n\n\nAll other FRAMverse packages.\n\n\n\nOct 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nframrsquared\n\n\nConnecting to FRAM databases, pulling and filtering tables, and analyzing runs.\n\n\n\nOct 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "installation.html",
+    "href": "installation.html",
+    "title": "Installation",
+    "section": "",
+    "text": "Installation and Use\nInstall the whole suite of FRAMverse R packages with the metapackage:\ninstall.packages(\"framverse\",\n                 repos = c(\"https://framverse.r-universe.dev\",\n                           \"https://cloud.r-project.org\"))\nThe suite of packages can then be loaded in scripts with library(framverse) or individually by package name (e.g., library(framrsquared)).\n\n\nMaking framverse access persistent\nTo make it easier to install and update the framverse packages, you can add the framverse r-universe to the list of locations R uses to find packages.\nAdd the following code to your Rprofile (e.g., with usethis::edit_r_profile):\noptions(repos = c(\n  you  = \"https://you.r-universe.dev\",\n  CRAN = \"https://cloud.r-project.org\"))\nAfter doing so, install.packages and updating will work as if the framverse packages are on CRAN."
+  }
+]
