@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "FRAMverse",
+    "section": "",
+    "text": "R packages for salmon management\nThe framverse meta-package is a collection of R packages to support salmon management in Washington State, with a particular emphasis on working with the Fishery Regulation Assessment Model (FRAM). These packages are maintained by the FRAM team of the Washington Department of Fish and Wildlife (WDFW).\nInstall the framverse package suite with\ninstall.packages(\"framverse\",\n                 repos = c(\"https://framverse.r-universe.dev\",\n                           \"https://cloud.r-project.org\"))\nThe following packages are included in framverse: .\nFor details on these packages and other software the WDFW FRAM team maintains, see Packages."
+  },
+  {
     "objectID": "installation.html",
     "href": "installation.html",
     "title": "Installation",
@@ -61,12 +68,5 @@
     "title": "FRAMverse software",
     "section": "Build local RMIS database",
     "text": "Build local RMIS database\nThe Regional Mark Information System (RMIS) is home to Coded Wire Tag (CWT) data from across the pacific northwest. Unfortunately, navigating the user interface can be a little clunky. We maintain R code to generate and update a local sqlite database with the relevant CWT information for salmon modeling. We find this makes it much easier to understand and process CWT data."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "FRAMverse",
-    "section": "",
-    "text": "R packages for salmon management\nThe framverse meta-package is a collection of R packages to support salmon management in Washington State, with a particular emphasis on working with the Fishery Regulation Assessment Model (FRAM). These packages are maintained by the FRAM team of the Washington Department of Fish and Wildlife (WDFW).\nInstall the framverse package suite with\ninstall.packages(\"framverse\",\n                 repos = c(\"https://framverse.r-universe.dev\",\n                           \"https://cloud.r-project.org\"))\nThe following packages are included in framverse: .\nFor details on these packages and other software the WDFW FRAM team maintains, see Packages."
   }
 ]
