@@ -41,6 +41,7 @@ jobs:
             any::pdftools
             any::png
             any::tidyverse
+            any::here
 
       - name: Render and publish
         uses: quarto-dev/quarto-actions/publish@v2
