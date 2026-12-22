@@ -1,9 +1,7 @@
 [
   {
-    "listing": "/index.html",
-    "items": [
-      "/posts/2026-12-17-framverse-launch/index.html"
-    ]
+    "listing": "/cheatsheets.html",
+    "items": []
   },
   {
     "listing": "/news.html",
@@ -12,7 +10,9 @@
     ]
   },
   {
-    "listing": "/cheatsheets.html",
-    "items": []
+    "listing": "/index.html",
+    "items": [
+      "/posts/2026-12-17-framverse-launch/index.html"
+    ]
   }
 ]
